@@ -1,0 +1,34 @@
+# Build outputs
+/dist/
+/build/
+
+# Dependencies
+/node_modules/
+threat-dashboard/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+threat-dashboard/.env
+threat-dashboard/.env.*
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test coverage and cache
+/coverage/
+threat-dashboard/coverage/
+threat-dashboard/.nyc_output/
+
+# Lock files (managed per project)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
